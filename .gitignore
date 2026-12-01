@@ -1,0 +1,13 @@
+[Bb]in/
+[Oo]bj/
+output-x64/
+.vs/
+.cosmos/
+*.user
+*.suo
+*.cache
+*.iso
+*.img
+*.vhd
+*.vmdk
+*.vhdx
