@@ -72,27 +72,6 @@ NumoOS/
 
 ```
 
-
-## Запуск в QEMU вручную (CLI)
-
-### 1. Создание виртуального диска (64 МБ, опционально для DiskFS)
-```bash
-qemu-img create -f raw disk.img 64M
-```
-*(При первом запуске отформатируйте диск в FAT32 или используйте встроенную `RamFS`, если диск не подключён).*
-
-### 2. Запуск скомпилированного ISO-образа в QEMU
-```bash
-qemu-system-x86_64 ^
-  -cdrom NumoOS/output-x64/NumoOS.iso ^
-  -drive file=disk.img,format=raw,if=ide ^
-  -m 512M ^
-  -vga std ^
-  -device virtio-mouse-pci
-```
-*(Для Linux/macOS замените символы переноса строки `^` на `\`).*
-
-
 ## Сборка и запуск
 
 ### 1. Через Visual Studio (рекомендуемый способ)
