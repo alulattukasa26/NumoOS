@@ -1,4 +1,4 @@
-\# NumoOS v1.0
+\# NumoOS v0.9
 
 
 
